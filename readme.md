@@ -376,11 +376,3 @@ npm run dev        # http://localhost:3000
 
 ---
 
-## 9. 팀 구성
-
-| 이름 | 역할 | 담당 |
-| --- | --- | --- |
-| 정서현 / 채석현 | PM | 프로젝트 기획, 성능·우선순위 정의, 발표 |
-| 권하림 / 최윤경 | Frontend | 대시보드 UI, API 연동 |
-| 정선웅 | Backend | 회원·상품·주문·결제 서비스 + `init-db`, 평가용 내부 API |
-| 표성주 | Backend | 셀러 평가 엔진(`recommend-service`) — 규칙·집계·점수/등급 |
